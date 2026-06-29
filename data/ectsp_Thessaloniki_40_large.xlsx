@@ -1,0 +1,10 @@
+file,city,n_customers,size
+ectsp_Athens_15_small.xlsx,Athens,15,small
+ectsp_Athens_25_medium.xlsx,Athens,25,medium
+ectsp_Athens_40_large.xlsx,Athens,40,large
+ectsp_Thessaloniki_15_small.xlsx,Thessaloniki,15,small
+ectsp_Thessaloniki_25_medium.xlsx,Thessaloniki,25,medium
+ectsp_Thessaloniki_40_large.xlsx,Thessaloniki,40,large
+ectsp_Patra_20_medium.xlsx,Patra,20,medium
+ectsp_Larisa_20_medium.xlsx,Larisa,20,medium
+ectsp_Larisa_30_large.xlsx,Larisa,30,large
